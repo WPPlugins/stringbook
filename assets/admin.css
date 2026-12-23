@@ -1,0 +1,147 @@
+.stringbook-projects {
+
+	& input[type="text"],
+	& input[type="url"],
+	& select {
+		width: 100%;
+	}
+
+	& select {
+		max-width: none;
+	}
+
+	& .column-actions {
+		width: 5em;
+		text-align: center;
+		white-space: nowrap;
+	}
+
+	& .column-subprojects {
+		width: 7em;
+		text-align: center;
+	}
+
+	& td {
+		vertical-align: middle;
+	}
+}
+
+.stringbook-update {
+	display: inline-block;
+	padding: 4px;
+	text-decoration: none;
+	vertical-align: middle;
+
+	&.is-busy {
+		pointer-events: none;
+		opacity: 0.6;
+
+		& .dashicons {
+			animation: stringbook-spin 1s linear infinite;
+		}
+	}
+}
+
+@keyframes stringbook-spin {
+
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.stringbook-remove.button-link {
+	padding: 4px;
+	color: #b32d2e;
+	text-decoration: none;
+
+	&:hover,
+	&:focus {
+		color: #8a2424;
+	}
+}
+
+.stringbook-projects-actions {
+	margin: 8px 0;
+
+	& .stringbook-add-project {
+		display: inline-flex;
+		align-items: center;
+		gap: 4px;
+
+		&[hidden] {
+			display: none;
+		}
+	}
+
+	& .button.stringbook-add-project .dashicons {
+		width: 20px;
+		height: 20px;
+		margin: 0 0 0 -4px;
+		font-size: 20px;
+		line-height: 20px;
+	}
+}
+
+/* Core styles the list (.ui-autocomplete, .wp-tags-autocomplete): only the two lines of each item here. */
+.stringbook-autocomplete {
+	max-height: 18em;
+	overflow-y: auto;
+
+	& li {
+		white-space: normal;
+	}
+}
+
+.stringbook-ac-label,
+.stringbook-ac-detail {
+	display: block;
+}
+
+.stringbook-ac-detail {
+	font-size: 12px;
+	opacity: 0.75;
+}
+
+/* Tabs and sections: room between the parts of each tab. */
+.stringbook-tabs {
+	margin-bottom: 1.5em;
+}
+
+.stringbook-section {
+	margin: 0 0 2.5em;
+
+	& > h2 {
+		margin: 0 0 0.75em;
+	}
+
+	& .description {
+		margin-top: 0.5em;
+	}
+
+	& .form-table {
+		margin-top: 0;
+
+		& td > .description {
+			max-width: 40em;
+		}
+	}
+}
+
+.stringbook-sync-now .submit {
+	padding-top: 0;
+}
+
+#stringbook-sync-status h3 {
+	margin-top: 2em;
+}
+
+/* Links that open GlotPress in a new tab, like core's external links. */
+.stringbook-external-icon.dashicons {
+	width: 14px;
+	height: 14px;
+	margin-inline-start: 2px;
+	font-size: 14px;
+	line-height: 1.4;
+	text-decoration: none;
+	vertical-align: text-bottom;
+}
